@@ -1,6 +1,6 @@
+import Image from "next/image";
 import { Award, Code2 } from "lucide-react";
 import { DEVELOPERS_TEAM, TECHNICAL_CONSULTANTS } from "@/src/data/posterData";
-import { SectionHeading } from "./SectionHeading";
 
 export function TeamSection() {
   return (
@@ -11,8 +11,8 @@ export function TeamSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         <div>
           <div className="flex items-center gap-3 mb-3">
-            <span className="w-6 h-0.5 bg-[#00843d] inline-block" />
-            <span className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#00843d]">
+            <span className="w-6 h-0.5 bg-primary inline-block" />
+            <span className="text-xs font-extrabold uppercase tracking-[0.14em] text-primary">
               Equipe do Projeto · DCOMP/UFS
             </span>
           </div>
@@ -23,7 +23,7 @@ export function TeamSection() {
 
         <div>
           <div className="flex items-center gap-2.5 mb-6">
-            <Code2 className="w-5 h-5 text-[#00843d]" />
+            <Code2 className="w-5 h-5 text-primary" />
             <h3 className="text-sm font-extrabold uppercase tracking-[0.12em] text-slate-700">
               Desenvolvedores
             </h3>
@@ -33,18 +33,20 @@ export function TeamSection() {
             {DEVELOPERS_TEAM.map((dev) => (
               <div
                 key={dev.name}
-                className="bg-[#f6f8fa] border border-slate-200/90 rounded-2xl p-5 flex flex-col items-center text-center"
+                className="bg-bg-light border border-slate-200/90 rounded-2xl p-5 flex flex-col items-center text-center"
               >
-                <img
+                <Image
                   src={dev.photo}
                   alt={dev.name}
-                  className="w-16 h-16 rounded-full object-cover border-2 border-[#00843d]/40 mb-3 shadow-2xs"
+                  width={64}
+                  height={64}
+                  className="w-16 h-16 rounded-full object-cover border-2 border-primary/40 mb-3 shadow-2xs"
                 />
                 <h4 className="text-sm font-extrabold text-slate-900 leading-snug">
                   {dev.shortName}
                 </h4>
                 <p className="text-[11px] text-slate-500 mt-0.5">{dev.name}</p>
-                <span className="mt-2.5 text-[11px] font-semibold text-[#00843d] bg-[#eaf6ef] px-2.5 py-0.5 rounded-full">
+                <span className="mt-2.5 text-[11px] font-semibold text-primary bg-primary-subtle px-2.5 py-0.5 rounded-full">
                   {dev.role}
                 </span>
               </div>
@@ -54,7 +56,7 @@ export function TeamSection() {
 
         <div>
           <div className="flex items-center gap-2.5 mb-6">
-            <Award className="w-5 h-5 text-[#002855]" />
+            <Award className="w-5 h-5 text-secondary" />
             <h3 className="text-sm font-extrabold uppercase tracking-[0.12em] text-slate-700">
               Consultoria Técnica (Professores Envolvidos)
             </h3>
@@ -64,12 +66,14 @@ export function TeamSection() {
             {TECHNICAL_CONSULTANTS.map((prof) => (
               <div
                 key={prof.name}
-                className="bg-[#f6f8fa] border border-slate-200/90 rounded-2xl p-5 flex flex-col items-center text-center"
+                className="bg-bg-light border border-slate-200/90 rounded-2xl p-5 flex flex-col items-center text-center"
               >
-                <img
+                <Image
                   src={prof.photo}
                   alt={prof.name}
-                  className="w-16 h-16 rounded-full object-cover border-2 border-[#002855]/40 mb-3 shadow-2xs"
+                  width={64}
+                  height={64}
+                  className="w-16 h-16 rounded-full object-cover border-2 border-secondary/40 mb-3 shadow-2xs"
                 />
                 <h4 className="text-sm font-extrabold text-slate-900">
                   {prof.shortName}
@@ -77,7 +81,7 @@ export function TeamSection() {
                 <p className="text-xs text-slate-600 mt-0.5 leading-snug">
                   {prof.name}
                 </p>
-                <span className="mt-2.5 text-[11px] font-semibold text-[#002855] bg-[#002855]/10 px-2.5 py-0.5 rounded-full">
+                <span className="mt-2.5 text-[11px] font-semibold text-secondary bg-secondary/10 px-2.5 py-0.5 rounded-full">
                   {prof.role}
                 </span>
               </div>
