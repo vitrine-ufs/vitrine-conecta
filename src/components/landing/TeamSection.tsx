@@ -1,9 +1,5 @@
-import { Award, Code2, Briefcase } from "lucide-react";
-import {
-  DEVELOPERS_TEAM,
-  TECHNICAL_CONSULTANTS,
-  DOMAIN_EXPERTS_POS,
-} from "@/src/data/posterData";
+import { Award, Code2 } from "lucide-react";
+import { DEVELOPERS_TEAM, TECHNICAL_CONSULTANTS } from "@/src/data/posterData";
 import { SectionHeading } from "./SectionHeading";
 
 export function TeamSection() {
@@ -84,45 +80,6 @@ export function TeamSection() {
                 <span className="mt-2.5 text-[11px] font-semibold text-[#002855] bg-[#002855]/10 px-2.5 py-0.5 rounded-full">
                   {prof.role}
                 </span>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div>
-          <div className="flex items-center gap-2.5 mb-6">
-            <Briefcase className="w-5 h-5 text-[#00843d]" />
-            <h3 className="text-sm font-extrabold uppercase tracking-[0.12em] text-slate-700">
-              Especialista(s) do Domínio (POs)
-            </h3>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {DOMAIN_EXPERTS_POS.map((po) => (
-              <div
-                key={po.name}
-                className="bg-white border border-slate-200 rounded-2xl p-5 shadow-2xs flex flex-col justify-between"
-              >
-                <div>
-                  <div className="flex items-center gap-3 mb-3">
-                    <img
-                      src={po.photo}
-                      alt={po.name}
-                      className="w-11 h-11 rounded-full object-cover shrink-0"
-                    />
-                    <div>
-                      <h4 className="text-sm font-extrabold text-slate-900 leading-tight">
-                        {po.shortName}
-                      </h4>
-                      <span className="text-[11px] font-semibold text-[#00843d]">
-                        {po.role}
-                      </span>
-                    </div>
-                  </div>
-                  <p className="text-xs text-slate-600 leading-relaxed">
-                    {po.focus}
-                  </p>
-                </div>
               </div>
             ))}
           </div>
