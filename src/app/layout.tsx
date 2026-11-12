@@ -30,7 +30,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className={`${inter.variable} ${jetbrainsMono.variable}`}>
-      <body className="min-h-screen flex flex-col selection:bg-[#00843d] selection:text-white">
+      <body className="min-h-screen flex flex-col selection:bg-primary selection:text-white">
         {children}
       </body>
     </html>
