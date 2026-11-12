@@ -326,13 +326,24 @@ export const DIFFERENTIALS = [
   },
 ];
 
-export const DEVELOPERS_TEAM = [
+export interface TeamMember {
+  name: string;
+  shortName: string;
+  role: string;
+  department?: string;
+  focus?: string;
+  initials: string;
+  photo: string;
+}
+
+export const DEVELOPERS_TEAM: TeamMember[] = [
   {
     name: "Davi Lira Santana",
     shortName: "Davi Lira",
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "DL",
+    photo: "/profiles/davi.jpeg",
   },
   {
     name: "Derick Teles Chagas",
@@ -340,6 +351,7 @@ export const DEVELOPERS_TEAM = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "DT",
+    photo: "/profiles/derick.jpeg",
   },
   {
     name: "Gabriel Batista Barbosa",
@@ -347,6 +359,7 @@ export const DEVELOPERS_TEAM = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "GB",
+    photo: "/profiles/gabriel.jpeg",
   },
   {
     name: "João Henrique Britto Bomfim",
@@ -354,6 +367,7 @@ export const DEVELOPERS_TEAM = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "JH",
+    photo: "/profiles/joao.jpeg",
   },
   {
     name: "Paulo Henrique Melo Rugani de Sousa",
@@ -361,16 +375,18 @@ export const DEVELOPERS_TEAM = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "PH",
+    photo: "/profiles/paulo.jpeg",
   },
 ];
 
-export const TECHNICAL_CONSULTANTS = [
+export const TECHNICAL_CONSULTANTS: TeamMember[] = [
   {
     name: "Profa. Dra. Débora Maria Coelho Nascimento",
     shortName: "Profa. Débora",
     role: "Docente & Coordenação da Disciplina",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "DN",
+    photo: "/profiles/debora.jpeg",
   },
   {
     name: "Profa. Dra. Adicinéia Aparecida de Oliveira",
@@ -378,6 +394,7 @@ export const TECHNICAL_CONSULTANTS = [
     role: "Consultoria Técnica & Docente",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "AO",
+    photo: "/profiles/adicineia.jpeg",
   },
   {
     name: "Prof. Dr. Edward David Moreno Ordonez",
@@ -385,6 +402,7 @@ export const TECHNICAL_CONSULTANTS = [
     role: "Consultoria Técnica & Docente",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "EM",
+    photo: "/profiles/edward.jpeg",
   },
   {
     name: "Prof. Rodolfo Botto",
@@ -392,16 +410,18 @@ export const TECHNICAL_CONSULTANTS = [
     role: "Consultoria Técnica",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "RB",
+    photo: "/profiles/botto.jpeg",
   },
 ];
 
-export const DOMAIN_EXPERTS_POS = [
+export const DOMAIN_EXPERTS_POS: TeamMember[] = [
   {
     name: "Profa. Dra. Débora Maria Coelho Nascimento",
     shortName: "Profa. Débora",
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Diretrizes do catálogo acadêmico, fluxos de submissão e visibilidade institucional.",
     initials: "DN",
+    photo: "/profiles/debora.jpeg",
   },
   {
     name: "Profa. Dra. Adicinéia Aparecida de Oliveira",
@@ -409,6 +429,7 @@ export const DOMAIN_EXPERTS_POS = [
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Governança de projetos de pesquisa, extensão e indicadores universitários.",
     initials: "AO",
+    photo: "/profiles/adicineia.jpeg",
   },
   {
     name: "Prof. Dr. Edward David Moreno Ordonez",
@@ -416,6 +437,7 @@ export const DOMAIN_EXPERTS_POS = [
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Curadoria científica, validação por ORCID e conexão com inovação e propriedade intelectual.",
     initials: "EM",
+    photo: "/profiles/edward.jpeg",
   },
   {
     name: "Prof. Rodolfo Botto",
@@ -423,5 +445,6 @@ export const DOMAIN_EXPERTS_POS = [
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Experiência de uso, validação de requisitos de negócio e homologação da plataforma.",
     initials: "RB",
+    photo: "/profiles/botto.jpeg",
   },
 ];

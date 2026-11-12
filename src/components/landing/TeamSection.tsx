@@ -39,9 +39,11 @@ export function TeamSection() {
                 key={dev.name}
                 className="bg-[#f6f8fa] border border-slate-200/90 rounded-2xl p-5 flex flex-col items-center text-center"
               >
-                <div className="w-16 h-16 rounded-full bg-white border-2 border-dashed border-[#00843d]/40 flex items-center justify-center text-[#002855] font-extrabold text-base mb-3 shadow-2xs">
-                  {dev.initials}
-                </div>
+                <img
+                  src={dev.photo}
+                  alt={dev.name}
+                  className="w-16 h-16 rounded-full object-cover border-2 border-[#00843d]/40 mb-3 shadow-2xs"
+                />
                 <h4 className="text-sm font-extrabold text-slate-900 leading-snug">
                   {dev.shortName}
                 </h4>
@@ -68,9 +70,11 @@ export function TeamSection() {
                 key={prof.name}
                 className="bg-[#f6f8fa] border border-slate-200/90 rounded-2xl p-5 flex flex-col items-center text-center"
               >
-                <div className="w-16 h-16 rounded-full bg-white border-2 border-dashed border-[#002855]/40 flex items-center justify-center text-[#002855] font-extrabold text-base mb-3 shadow-2xs">
-                  {prof.initials}
-                </div>
+                <img
+                  src={prof.photo}
+                  alt={prof.name}
+                  className="w-16 h-16 rounded-full object-cover border-2 border-[#002855]/40 mb-3 shadow-2xs"
+                />
                 <h4 className="text-sm font-extrabold text-slate-900">
                   {prof.shortName}
                 </h4>
@@ -101,9 +105,11 @@ export function TeamSection() {
               >
                 <div>
                   <div className="flex items-center gap-3 mb-3">
-                    <div className="w-11 h-11 rounded-full bg-[#eaf6ef] text-[#00843d] font-extrabold text-xs flex items-center justify-center shrink-0">
-                      {po.initials}
-                    </div>
+                    <img
+                      src={po.photo}
+                      alt={po.name}
+                      className="w-11 h-11 rounded-full object-cover shrink-0"
+                    />
                     <div>
                       <h4 className="text-sm font-extrabold text-slate-900 leading-tight">
                         {po.shortName}
