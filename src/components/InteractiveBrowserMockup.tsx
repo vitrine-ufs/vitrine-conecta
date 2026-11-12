@@ -98,7 +98,7 @@ export default function InteractiveBrowserMockup() {
         className="hidden lg:flex items-center gap-3.5 bg-white text-slate-900 rounded-2xl px-4 py-3 shadow-2xl border border-slate-200/90 absolute -right-6 top-16 z-30 max-w-xs"
         aria-label="Notificação de solicitação de vaga"
       >
-        <div className="w-10 h-10 rounded-xl bg-[#002855] text-white flex items-center justify-center shrink-0">
+        <div className="w-10 h-10 rounded-xl bg-secondary text-white flex items-center justify-center shrink-0">
           <UserCheck className="w-5 h-5" />
         </div>
         <div className="text-left">
@@ -116,7 +116,7 @@ export default function InteractiveBrowserMockup() {
         className="hidden lg:flex items-center gap-3.5 bg-white text-slate-900 rounded-2xl px-4 py-3 shadow-2xl border border-slate-200/90 absolute -left-6 -bottom-5 z-30 max-w-xs"
         aria-label="Selo de orientação confirmada por ORCID"
       >
-        <div className="w-10 h-10 rounded-xl bg-[#00843d] text-white flex items-center justify-center shrink-0">
+        <div className="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center shrink-0">
           <CheckCircle2 className="w-5 h-5" />
         </div>
         <div className="text-left">
@@ -146,7 +146,7 @@ export default function InteractiveBrowserMockup() {
             <button
               type="button"
               onClick={resetBannerView}
-              className="text-[11px] font-semibold text-[#00843d] hover:underline ml-2 shrink-0"
+              className="text-[11px] font-semibold text-primary hover:underline ml-2 shrink-0"
               title="Restaurar filtro original do pôster"
             >
               Visão do pôster
@@ -157,7 +157,7 @@ export default function InteractiveBrowserMockup() {
             href="https://vitrinepubliufs-kohl.vercel.app/catalog"
             target="_blank"
             rel="noreferrer"
-            className="text-xs font-semibold text-[#002855] hover:text-[#00843d] inline-flex items-center gap-1 transition-colors"
+            className="text-xs font-semibold text-secondary hover:text-primary inline-flex items-center gap-1 transition-colors"
           >
             Abrir real <ExternalLink className="w-3.5 h-3.5" />
           </a>
@@ -166,24 +166,24 @@ export default function InteractiveBrowserMockup() {
         {/* Navbar Interna Simulada do Sistema */}
         <div className="border-b border-slate-100 px-5 sm:px-8 py-3.5 flex items-center justify-between bg-white">
           <div className="flex items-center gap-2.5 font-extrabold text-slate-900 text-base">
-            <span className="w-7 h-7 rounded-lg bg-[#00843d] text-white inline-flex items-center justify-center text-xs font-bold shadow-sm">
+            <span className="w-7 h-7 rounded-lg bg-primary text-white inline-flex items-center justify-center text-xs font-bold shadow-sm">
               V
             </span>
             <span>
-              Vitrine <span className="text-[#00843d]">UFS</span>
+              Vitrine <span className="text-primary">UFS</span>
             </span>
           </div>
 
           <div className="hidden md:flex items-center gap-6 text-xs font-medium text-slate-500">
             <span>Início</span>
-            <span className="text-[#00843d] font-bold">Catálogo</span>
+            <span className="text-primary font-bold">Catálogo</span>
             <span>Categorias</span>
             <span>Sobre</span>
           </div>
 
           <div className="flex items-center gap-3">
             <div className="relative">
-              <span className="w-7 h-7 rounded-lg bg-[#002855] text-white inline-flex items-center justify-center text-xs font-bold">
+              <span className="w-7 h-7 rounded-lg bg-secondary text-white inline-flex items-center justify-center text-xs font-bold">
                 UFS
               </span>
               <span className="absolute -top-1.5 -right-1.5 w-4 h-4 rounded-full bg-red-600 text-white text-[10px] font-bold inline-flex items-center justify-center">
@@ -204,7 +204,7 @@ export default function InteractiveBrowserMockup() {
                 Pesquisas, softwares, provas de conceito, extensão e iniciação científica.
               </p>
             </div>
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#00843d] bg-[#eaf6ef] border border-[#00843d]/20 px-2.5 py-1 rounded-full">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-primary bg-primary-subtle border border-primary/20 px-2.5 py-1 rounded-full">
               <Sparkles className="w-3.5 h-3.5" /> Demonstração interativa — teste os filtros abaixo
             </span>
           </div>
@@ -219,7 +219,7 @@ export default function InteractiveBrowserMockup() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Buscar por título, tecnologia, área ou orientador..."
-                className="w-full bg-white border border-slate-200 rounded-xl pl-10 pr-4 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#00843d] focus:border-transparent"
+                className="w-full bg-white border border-slate-200 rounded-xl pl-10 pr-4 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
               />
             </div>
             <button
@@ -232,7 +232,7 @@ export default function InteractiveBrowserMockup() {
                   resetBannerView();
                 }
               }}
-              className="bg-[#00843d] hover:bg-[#006a31] text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition-colors shrink-0 cursor-pointer"
+              className="bg-primary hover:bg-primary-hover text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition-colors shrink-0 cursor-pointer"
             >
               Buscar
             </button>
@@ -255,8 +255,8 @@ export default function InteractiveBrowserMockup() {
                     }}
                     className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-all cursor-pointer ${
                       isSelected
-                        ? "bg-[#00843d] text-white shadow-sm"
-                        : "bg-white text-slate-600 border border-slate-200 hover:border-[#00843d]/40 hover:text-slate-900"
+                        ? "bg-primary text-white shadow-sm"
+                        : "bg-white text-slate-600 border border-slate-200 hover:border-primary/40 hover:text-slate-900"
                     }`}
                   >
                     {area}
@@ -273,7 +273,7 @@ export default function InteractiveBrowserMockup() {
                 onChange={(e) =>
                   setSortBy(e.target.value as "relevant" | "views" | "likes")
                 }
-                className="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#00843d]"
+                className="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-primary"
               >
                 <option value="relevant">Mais relevantes</option>
                 <option value="views">Mais visualizados</option>
@@ -305,7 +305,7 @@ export default function InteractiveBrowserMockup() {
               return (
                 <article
                   key={project.id}
-                  className="bg-white rounded-xl border border-slate-200/90 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md hover:border-[#00843d]/40 transition-all"
+                  className="bg-white rounded-xl border border-slate-200/90 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md hover:border-primary/40 transition-all"
                 >
                   <div>
                     {/* Capa Ilustrada do Card */}
@@ -325,7 +325,7 @@ export default function InteractiveBrowserMockup() {
                     {/* Corpo do Card */}
                     <div className="p-4">
                       <div className="flex items-center justify-between gap-2 mb-2">
-                        <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#00843d] truncate">
+                        <span className="text-[10px] font-extrabold uppercase tracking-wider text-primary truncate">
                           {project.typeLabel}
                         </span>
                         <span
@@ -380,9 +380,9 @@ export default function InteractiveBrowserMockup() {
 
           {/* Barra de Inspeção de Metadados Específicos do Projeto Selecionado */}
           {activeProject && (
-            <div className="mt-4 p-4 rounded-xl bg-[#002855] text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3 animate-fadeIn">
+            <div className="mt-4 p-4 rounded-xl bg-secondary text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3 animate-fadeIn">
               <div>
-                <div className="flex items-center gap-2 text-xs text-[#52e093] font-semibold">
+                <div className="flex items-center gap-2 text-xs text-primary-mint font-semibold">
                   <span>Raio-X de Metadados ({activeProject.typeCode})</span>
                   <span>•</span>
                   <span>{activeProject.areaLabel}</span>

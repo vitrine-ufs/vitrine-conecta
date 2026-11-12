@@ -12,17 +12,17 @@ const NAV_LINKS = [
 
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-50 bg-[#002855]/95 backdrop-blur-md border-b border-white/10 text-white">
+    <header className="sticky top-0 z-50 bg-secondary/95 backdrop-blur-md border-b border-white/10 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         <a
           href="#topo"
           className="flex items-center gap-3 font-extrabold text-lg sm:text-xl tracking-tight"
         >
-          <span className="w-9 h-9 rounded-xl bg-[#00843d] flex items-center justify-center text-white shadow-sm">
+          <span className="w-9 h-9 rounded-xl bg-primary flex items-center justify-center text-white shadow-sm">
             <Box className="w-5 h-5 stroke-[2.2]" />
           </span>
           <span>
-            Vitrine <span className="text-[#52e093]">UFS</span>
+            Vitrine <span className="text-primary-mint">UFS</span>
           </span>
         </a>
 
@@ -34,7 +34,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="hover:text-[#52e093] transition-colors"
+              className="hover:text-primary-mint transition-colors"
             >
               {link.label}
             </a>
@@ -55,7 +55,7 @@ export function Navbar() {
             href="https://vitrinepubliufs-kohl.vercel.app"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold bg-[#00843d] hover:bg-[#006a31] text-white px-4 py-2 rounded-xl shadow-sm transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold bg-primary hover:bg-primary-hover text-white px-4 py-2 rounded-xl shadow-sm transition-colors"
           >
             <span>Acessar Sistema</span>
             <ArrowUpRight className="w-4 h-4" />
