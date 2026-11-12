@@ -39,7 +39,7 @@ export function ContactSection() {
             <div className="bg-white p-2.5 rounded-xl border border-slate-200 shrink-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&color=002855&data=https%3A%2F%2Fvitrinepubliufs.vercel.app"
+                src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&color=002855&data=https%3A%2F%2Fvitrinepubliufs-kohl.vercel.app"
                 alt="QR Code para acessar a plataforma Vitrine UFS"
                 width={104}
                 height={104}
@@ -55,12 +55,12 @@ export function ContactSection() {
                 Acesse pelo celular ou navegador
               </p>
               <a
-                href="https://vitrinepubliufs.vercel.app"
+                href="https://vitrinepubliufs-kohl.vercel.app"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00843d] hover:underline"
               >
-                <span>vitrinepubliufs.vercel.app</span>
+                <span>vitrinepubliufs-kohl.vercel.app</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>

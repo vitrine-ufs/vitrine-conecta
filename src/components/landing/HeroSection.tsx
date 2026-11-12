@@ -33,7 +33,7 @@ export function HeroSection() {
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
-              href="https://vitrinepubliufs.vercel.app"
+              href="https://vitrinepubliufs-kohl.vercel.app"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 bg-[#00843d] hover:bg-[#006a31] text-white font-bold text-sm px-6 py-3 rounded-xl shadow-md transition-colors"

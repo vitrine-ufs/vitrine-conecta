@@ -154,7 +154,7 @@ export default function InteractiveBrowserMockup() {
           </div>
 
           <a
-            href="https://vitrinepubliufs.vercel.app/catalog"
+            href="https://vitrinepubliufs-kohl.vercel.app/catalog"
             target="_blank"
             rel="noreferrer"
             className="text-xs font-semibold text-[#002855] hover:text-[#00843d] inline-flex items-center gap-1 transition-colors"

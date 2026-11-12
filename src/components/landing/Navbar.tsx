@@ -52,7 +52,7 @@ export function Navbar() {
             <span>GitHub</span>
           </a>
           <a
-            href="https://vitrinepubliufs.vercel.app"
+            href="https://vitrinepubliufs-kohl.vercel.app"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold bg-[#00843d] hover:bg-[#006a31] text-white px-4 py-2 rounded-xl shadow-sm transition-colors"
