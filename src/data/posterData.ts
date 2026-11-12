@@ -343,7 +343,7 @@ export const DEVELOPERS_TEAM: TeamMember[] = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "DL",
-    photo: "/profiles/davi.jpeg",
+    photo: "/profiles/davi.webp",
   },
   {
     name: "Derick Teles Chagas",
@@ -351,7 +351,7 @@ export const DEVELOPERS_TEAM: TeamMember[] = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "DT",
-    photo: "/profiles/derick.jpeg",
+    photo: "/profiles/derick.webp",
   },
   {
     name: "Gabriel Batista Barbosa",
@@ -359,7 +359,7 @@ export const DEVELOPERS_TEAM: TeamMember[] = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "GB",
-    photo: "/profiles/gabriel.jpeg",
+    photo: "/profiles/gabriel.webp",
   },
   {
     name: "João Henrique Britto Bomfim",
@@ -367,7 +367,7 @@ export const DEVELOPERS_TEAM: TeamMember[] = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "JH",
-    photo: "/profiles/joao.jpeg",
+    photo: "/profiles/joao.webp",
   },
   {
     name: "Paulo Henrique Melo Rugani de Sousa",
@@ -375,7 +375,7 @@ export const DEVELOPERS_TEAM: TeamMember[] = [
     role: "Desenvolvedor Full-Stack",
     department: "Ciência da Computação · DCOMP/UFS",
     initials: "PH",
-    photo: "/profiles/paulo.jpeg",
+    photo: "/profiles/paulo.webp",
   },
 ];
 
@@ -386,7 +386,7 @@ export const TECHNICAL_CONSULTANTS: TeamMember[] = [
     role: "Docente & Coordenação da Disciplina",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "DN",
-    photo: "/profiles/debora.jpeg",
+    photo: "/profiles/debora.webp",
   },
   {
     name: "Profa. Dra. Adicinéia Aparecida de Oliveira",
@@ -394,7 +394,7 @@ export const TECHNICAL_CONSULTANTS: TeamMember[] = [
     role: "Consultoria Técnica & Docente",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "AO",
-    photo: "/profiles/adicineia.jpeg",
+    photo: "/profiles/adicineia.webp",
   },
   {
     name: "Prof. Dr. Edward David Moreno Ordonez",
@@ -402,7 +402,7 @@ export const TECHNICAL_CONSULTANTS: TeamMember[] = [
     role: "Consultoria Técnica & Docente",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "EM",
-    photo: "/profiles/edward.jpeg",
+    photo: "/profiles/edward.webp",
   },
   {
     name: "Prof. Rodolfo Botto",
@@ -410,7 +410,7 @@ export const TECHNICAL_CONSULTANTS: TeamMember[] = [
     role: "Consultoria Técnica",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "RB",
-    photo: "/profiles/botto.jpeg",
+    photo: "/profiles/botto.webp",
   },
 ];
 
@@ -421,7 +421,7 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Diretrizes do catálogo acadêmico, fluxos de submissão e visibilidade institucional.",
     initials: "DN",
-    photo: "/profiles/debora.jpeg",
+    photo: "/profiles/debora.webp",
   },
   {
     name: "Profa. Dra. Adicinéia Aparecida de Oliveira",
@@ -429,7 +429,7 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Governança de projetos de pesquisa, extensão e indicadores universitários.",
     initials: "AO",
-    photo: "/profiles/adicineia.jpeg",
+    photo: "/profiles/adicineia.webp",
   },
   {
     name: "Prof. Dr. Edward David Moreno Ordonez",
@@ -437,7 +437,7 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Curadoria científica, validação por ORCID e conexão com inovação e propriedade intelectual.",
     initials: "EM",
-    photo: "/profiles/edward.jpeg",
+    photo: "/profiles/edward.webp",
   },
   {
     name: "Prof. Rodolfo Botto",
@@ -445,6 +445,6 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     role: "Product Owner (PO) & Especialista do Domínio",
     focus: "Experiência de uso, validação de requisitos de negócio e homologação da plataforma.",
     initials: "RB",
-    photo: "/profiles/botto.jpeg",
+    photo: "/profiles/botto.webp",
   },
 ];
