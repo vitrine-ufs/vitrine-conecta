@@ -12,7 +12,7 @@ export function DifferentialsSection() {
         <SectionHeading label="Diferenciais" light />
 
         <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight mb-10 max-w-3xl">
-          Por que o Vitrine UFS transforma publicações estáticas em conexões reais
+          Por que o Vitrine Conecta transforma publicações estáticas em conexões reais
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

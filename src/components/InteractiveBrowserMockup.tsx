@@ -141,7 +141,7 @@ export default function InteractiveBrowserMockup() {
 
           <div className="flex-1 max-w-md bg-white border border-slate-200/90 rounded-lg px-3 py-1 text-xs text-slate-500 flex items-center justify-between">
             <span className="truncate font-medium text-slate-600">
-              Vitrine UFS · Catálogo
+              Vitrine Conecta · Catálogo
             </span>
             <button
               type="button"
@@ -170,7 +170,7 @@ export default function InteractiveBrowserMockup() {
               V
             </span>
             <span>
-              Vitrine <span className="text-primary">UFS</span>
+              Vitrine <span className="text-primary">Conecta</span>
             </span>
           </div>
 

@@ -15,9 +15,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Vitrine UFS — Inovação que ninguém vê é inovação que não existe",
+  title: "Vitrine Conecta — Inovação que ninguém vê é inovação que não existe",
   description:
-    "Pôster digital e apresentação oficial do projeto Vitrine UFS (LinkPoc) — O catálogo vivo de tudo que a universidade produz, desenvolvido no DCOMP/UFS.",
+    "Pôster digital e apresentação oficial do projeto Vitrine Conecta (LinkPoc) — O catálogo vivo de tudo que a universidade produz, desenvolvido no DCOMP/UFS.",
   icons: {
     icon: "/favicon.svg",
   },

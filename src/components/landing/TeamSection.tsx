@@ -17,7 +17,7 @@ export function TeamSection() {
             </span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Quem construiu e orientou o Vitrine UFS
+            Quem construiu e orientou o Vitrine Conecta
           </h2>
         </div>
 

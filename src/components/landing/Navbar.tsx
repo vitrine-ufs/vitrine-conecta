@@ -21,7 +21,7 @@ export function Navbar() {
             <Box className="w-5 h-5 stroke-[2.2]" />
           </span>
           <span>
-            Vitrine <span className="text-primary-mint">UFS</span>
+            Vitrine <span className="text-primary-mint">Conecta</span>
           </span>
         </a>
 

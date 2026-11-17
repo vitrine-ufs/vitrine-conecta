@@ -86,7 +86,7 @@ export default function ArchitectureAndJourneys() {
 
           <div
             role="tablist"
-            aria-label="Perfis de usuário do Vitrine UFS"
+            aria-label="Perfis de usuário do Vitrine Conecta"
             className="flex flex-wrap gap-2 mb-6 border-b border-slate-100 pb-4"
           >
             {ROLE_JOURNEYS.map((item) => {

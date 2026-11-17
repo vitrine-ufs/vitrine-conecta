@@ -24,7 +24,7 @@ export function HeroSection() {
             </div>
             <div>
               <span className="text-2xl sm:text-3xl font-extrabold tracking-tight block leading-none">
-                Vitrine <span className="text-primary-mint">UFS</span>
+                Vitrine <span className="text-primary-mint">Conecta</span>
               </span>
               <span className="text-xs text-slate-300 font-medium mt-1 block">
                 Departamento de Computação (DCOMP) · Universidade Federal de Sergipe
@@ -40,7 +40,7 @@ export function HeroSection() {
           </h1>
 
           <p className="text-base sm:text-xl text-slate-200 leading-relaxed max-w-3xl font-normal">
-            O Vitrine UFS é o catálogo vivo de tudo que a universidade produz, e a ponte entre quem cria e quem procura.
+            O Vitrine Conecta é o catálogo vivo de tudo que a universidade produz, e a ponte entre quem cria e quem procura.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -50,7 +50,7 @@ export function HeroSection() {
               rel="noreferrer"
               className="inline-flex items-center gap-2 bg-primary hover:bg-primary-hover text-white font-bold text-sm px-6 py-3 rounded-xl shadow-md transition-colors"
             >
-              <span>Explorar Vitrine UFS Ao Vivo</span>
+              <span>Explorar Vitrine Conecta</span>
               <ExternalLink className="w-4 h-4" />
             </a>
             <a

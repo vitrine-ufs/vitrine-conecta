@@ -40,7 +40,7 @@ export function ContactSection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&color=002855&data=https%3A%2F%2Fvitrinepubliufs-kohl.vercel.app"
-                alt="QR Code para acessar a plataforma Vitrine UFS"
+                alt="QR Code para acessar a plataforma Vitrine Conecta"
                 width={104}
                 height={104}
                 className="w-24 h-24 sm:w-26 sm:h-26 rounded-lg"

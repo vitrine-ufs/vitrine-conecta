@@ -204,7 +204,7 @@ export const MAIN_FEATURES = [
   },
   {
     id: "pagina-projeto",
-    title: "Página do projeto",
+    title: "Páginas dos projetos",
     bannerCopy: "Objetivo, equipe, orientador, etapas e arquivos num só lugar.",
     technicalDetail:
       "Cada trabalho gera automaticamente uma Landing Page estruturada (Objetivo, Funcionalidades, Diferenciais e vídeo Pitch), galeria de documentos PDF/imagens (até 5 MB) e calendário de etapas com fotos de comprovação.",

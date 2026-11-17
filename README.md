@@ -1,6 +1,6 @@
-# Vitrine UFS — Página Web de Apresentação do Projeto (Pôster Digital)
+# Vitrine Conecta — Página Web de Apresentação do Projeto (Pôster Digital)
 
-Aplicação web independente em **Next.js 16 (App Router) + React 19 + Tailwind CSS v4**, construída para apresentar o projeto **Vitrine UFS (LinkPoc)** do Departamento de Computação da Universidade Federal de Sergipe (**DCOMP/UFS**).
+Aplicação web independente em **Next.js 16 (App Router) + React 19 + Tailwind CSS v4**, construída para apresentar o projeto **Vitrine Conecta (LinkPoc)** do Departamento de Computação da Universidade Federal de Sergipe (**DCOMP/UFS**).
 
 Sincronizada visualmente com o **Banner Oficial A1** e seguindo todas as diretrizes da disciplina:
 - **Logo da solução + Frase de impacto** (*"Inovação que ninguém vê é inovação que não existe."*)

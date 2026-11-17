@@ -13,11 +13,8 @@ export function FeaturesSection() {
 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Tudo o que um projeto acadêmico precisa para ser descoberto
+            Os 6 pilares centrais do sistema
           </h2>
-          <p className="text-xs sm:text-sm text-slate-600 max-w-md">
-            Os 6 pilares centrais do sistema combinam divulgação científica, recrutamento de equipe e governança institucional.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
