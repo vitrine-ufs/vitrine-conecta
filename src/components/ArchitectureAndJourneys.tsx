@@ -13,10 +13,6 @@ import {
   Clock,
   FileCheck,
   Users,
-  Layers,
-  Database,
-  Server,
-  Globe,
 } from "lucide-react";
 
 export default function ArchitectureAndJourneys() {
@@ -271,77 +267,6 @@ export default function ArchitectureAndJourneys() {
         </div>
       </div>
 
-      {/* 4. RAIO-X DA ARQUITETURA DE SOFTWARE (CLEAN ARCHITECTURE + NEXT.JS 16) */}
-      <div className="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-xs">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-          <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00843d]">
-              Raio-X de Engenharia de Software
-            </span>
-            <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">
-              Arquitetura Real Construída no Repositório LinkPoc
-            </h3>
-          </div>
-          <div className="flex flex-wrap gap-2 text-xs font-mono">
-            <span className="bg-[#eaf6ef] text-[#00843d] px-3 py-1 rounded-full font-bold">
-              54 Casos de Uso
-            </span>
-            <span className="bg-slate-100 text-[#002855] px-3 py-1 rounded-full font-bold">
-              12 Controllers REST
-            </span>
-            <span className="bg-slate-100 text-[#002855] px-3 py-1 rounded-full font-bold">
-              14 Entidades · 27 Migrations
-            </span>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div className="rounded-xl border border-slate-200 p-5 bg-slate-50/50">
-            <div className="w-9 h-9 rounded-lg bg-[#eaf6ef] text-[#00843d] flex items-center justify-center mb-3">
-              <Globe className="w-5 h-5" />
-            </div>
-            <h4 className="text-sm font-extrabold text-slate-900 mb-1">
-              Frontend SSR & Edge Guard
-            </h4>
-            <p className="text-xs text-[#00843d] font-mono font-semibold mb-2">
-              Next.js 16.2 · React 19 · Tailwind v4
-            </p>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              Cliente fino renderizado no servidor com 13 módulos de Server Actions, validação com Zod 4, estado atômico em Jotai e proteção de rotas no Edge (<code className="font-mono">proxy.ts</code>) usando cookies <code className="font-mono">httpOnly</code> com refresh automático.
-            </p>
-          </div>
-
-          <div className="rounded-xl border border-slate-200 p-5 bg-slate-50/50">
-            <div className="w-9 h-9 rounded-lg bg-[#002855]/10 text-[#002855] flex items-center justify-center mb-3">
-              <Server className="w-5 h-5" />
-            </div>
-            <h4 className="text-sm font-extrabold text-slate-900 mb-1">
-              Backend em Clean Architecture
-            </h4>
-            <p className="text-xs text-[#002855] font-mono font-semibold mb-2">
-              .NET 10 Web API · FluentValidation · Mapster
-            </p>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              Dividido em 4 camadas estritas (<code className="font-mono">Api</code>, <code className="font-mono">Application</code>, <code className="font-mono">Domain</code>, <code className="font-mono">Infrastructure</code>) + <code className="font-mono">Shared</code>. Senhas com BCrypt (custo 11), rotação de Refresh Token e testes automatizados com xUnit, Moq, Bogus e Shouldly.
-            </p>
-          </div>
-
-          <div className="rounded-xl border border-slate-200 p-5 bg-slate-50/50">
-            <div className="w-9 h-9 rounded-lg bg-[#eaf6ef] text-[#00843d] flex items-center justify-center mb-3">
-              <Database className="w-5 h-5" />
-            </div>
-            <h4 className="text-sm font-extrabold text-slate-900 mb-1">
-              Persistência & Integrações
-            </h4>
-            <p className="text-xs text-[#00843d] font-mono font-semibold mb-2">
-              PostgreSQL 16 · ORCID XML · S3/R2 · MailKit
-            </p>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              EF Core 9 com Npgsql, armazenamento de capas e anexos em nuvem compatível com AWS S3 / Cloudflare R2, consulta em tempo real à API pública do ORCID e envio de e-mails transacionais via SMTP StartTLS.
-            </p>
-          </div>
-        </div>
-      </div>
     </div>
   );
 }

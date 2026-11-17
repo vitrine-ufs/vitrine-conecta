@@ -4,7 +4,7 @@ import { GithubIcon } from "./icons";
 const NAV_LINKS = [
   { href: "#objetivo", label: "Objetivo" },
   { href: "#funcionalidades", label: "Principais Funcionalidades" },
-  { href: "#como-funciona", label: "Como Funciona & Raio-X" },
+  { href: "#como-funciona", label: "Como Funciona" },
   { href: "#diferenciais", label: "Diferenciais" },
   { href: "#equipe", label: "Equipe & POs" },
   { href: "#contato", label: "Contato" },
