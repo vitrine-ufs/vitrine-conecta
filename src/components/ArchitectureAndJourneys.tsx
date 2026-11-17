@@ -76,7 +76,7 @@ export default function ArchitectureAndJourneys() {
           <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-primary">
-                Visão por Perfil de Acesso (RBAC)
+                Visão por Perfil de Acesso
               </span>
               <h3 className="text-xl font-extrabold text-slate-900 mt-1">
                 O que cada ator realiza dentro da plataforma
