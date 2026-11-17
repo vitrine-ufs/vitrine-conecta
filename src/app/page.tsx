@@ -10,7 +10,7 @@ import { SiteFooter } from "@/src/components/landing/SiteFooter";
 
 export default function PosterPresentationPage() {
   return (
-    <div id="topo" className="min-h-screen flex flex-col bg-[#f6f8fa] text-slate-900">
+    <div id="topo" className="min-h-screen flex flex-col bg-bg-light text-slate-900">
       <Navbar />
       <main className="flex-1">
         <HeroSection />

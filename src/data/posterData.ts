@@ -1,7 +1,6 @@
 export interface MockProject {
   id: string;
   typeLabel: string;
-  typeCode: string;
   areaLabel: string;
   statusLabel: "Vagas Abertas" | "Publicado" | "Em Andamento";
   statusTone: "danger" | "success" | "info";
@@ -19,7 +18,6 @@ export const SHOWCASE_PROJECTS: MockProject[] = [
   {
     id: "pragas-coqueiro",
     typeLabel: "Iniciação Científica / TCC",
-    typeCode: "undergraduate_research",
     areaLabel: "Ciências Exatas",
     statusLabel: "Vagas Abertas",
     statusTone: "danger",
@@ -36,7 +34,6 @@ export const SHOWCASE_PROJECTS: MockProject[] = [
   {
     id: "qualidade-agua",
     typeLabel: "Registro de Software",
-    typeCode: "software_registration",
     areaLabel: "Engenharias",
     statusLabel: "Publicado",
     statusTone: "success",
@@ -52,7 +49,6 @@ export const SHOWCASE_PROJECTS: MockProject[] = [
   {
     id: "robotica-escolas",
     typeLabel: "Publicação de Extensão",
-    typeCode: "extension_project",
     areaLabel: "Ciências Exatas",
     statusLabel: "Em Andamento",
     statusTone: "info",
@@ -68,7 +64,6 @@ export const SHOWCASE_PROJECTS: MockProject[] = [
   {
     id: "diagnostico-ia",
     typeLabel: "Pesquisa Científica",
-    typeCode: "scientific_research",
     areaLabel: "Ciências da Saúde",
     statusLabel: "Publicado",
     statusTone: "success",
@@ -84,7 +79,6 @@ export const SHOWCASE_PROJECTS: MockProject[] = [
   {
     id: "irrigacao-inteligente",
     typeLabel: "Publicação de POC",
-    typeCode: "poc_project",
     areaLabel: "Ciências Agrárias",
     statusLabel: "Vagas Abertas",
     statusTone: "danger",
@@ -101,7 +95,6 @@ export const SHOWCASE_PROJECTS: MockProject[] = [
   {
     id: "acervo-historico",
     typeLabel: "Artigo de Congresso",
-    typeCode: "congress_article",
     areaLabel: "Ciências Humanas",
     statusLabel: "Publicado",
     statusTone: "success",
@@ -129,44 +122,74 @@ export const PUBLICATION_CATEGORIES = [
   {
     code: "poc_project",
     name: "Publicação de POC",
-    summary: "Provas de conceito, protótipos funcionais e validação tecnológica.",
-    fields: ["Vídeo Pitch", "Objetivo, Funcionalidades e Diferenciais", "Stack Tecnológica"],
+    summary:
+      "Provas de conceito, protótipos funcionais e validação tecnológica.",
+    fields: [
+      "Vídeo Pitch",
+      "Objetivo, Funcionalidades e Diferenciais",
+      "Stack Tecnológica",
+    ],
   },
   {
     code: "scientific_research",
     name: "Pesquisa Científica",
-    summary: "Investigações acadêmicas com rastreabilidade bibliográfica e fomento.",
-    fields: ["DOI / ISBN", "Periódico ou Conferência", "Financiamento / Edital"],
+    summary:
+      "Investigações acadêmicas com rastreabilidade bibliográfica e fomento.",
+    fields: [
+      "DOI / ISBN",
+      "Periódico ou Conferência",
+      "Financiamento / Edital",
+    ],
   },
   {
     code: "software_registration",
     name: "Registro de Software",
-    summary: "Sistemas, bibliotecas e aplicações produzidas nos laboratórios da UFS.",
-    fields: ["Linguagens Principais", "Licença de Software (MIT, GPL, Apache)", "Anexos e Repositório"],
+    summary:
+      "Sistemas, bibliotecas e aplicações produzidas nos laboratórios da UFS.",
+    fields: [
+      "Linguagens Principais",
+      "Licença de Software (MIT, GPL, Apache)",
+      "Anexos e Repositório",
+    ],
   },
   {
     code: "undergraduate_research",
     name: "Iniciação Científica / TCC",
     summary: "Projetos PIBIC, PIBITI, PIBID e Trabalhos de Conclusão de Curso.",
-    fields: ["Programa de IC / TCC", "Início e Fim da Vigência", "Financiamento / Bolsa"],
+    fields: [
+      "Programa de IC / TCC",
+      "Início e Fim da Vigência",
+      "Financiamento / Bolsa",
+    ],
   },
   {
     code: "extension_project",
     name: "Publicação de Extensão",
-    summary: "Ações diretas da universidade junto a escolas, comunidades e órgãos públicos.",
-    fields: ["Público-Alvo", "Local / Comunidade Atendida", "Período de Execução"],
+    summary:
+      "Ações diretas da universidade junto a escolas, comunidades e órgãos públicos.",
+    fields: [
+      "Público-Alvo",
+      "Local / Comunidade Atendida",
+      "Período de Execução",
+    ],
   },
   {
     code: "congress_article",
     name: "Artigo de Congresso",
-    summary: "Publicações apresentadas em simpósios, congressos nacionais e internacionais.",
+    summary:
+      "Publicações apresentadas em simpósios, congressos nacionais e internacionais.",
     fields: ["Evento / Congresso", "ISSN / ISBN", "Página Inicial e Final"],
   },
   {
     code: "technical_report",
     name: "Relatório Técnico",
-    summary: "Documentação formal de resultados, pareceres e arquiteturas institucionais.",
-    fields: ["Instituição Emissora (ex: DCOMP/UFS)", "Número do Relatório", "Classificação de Acesso"],
+    summary:
+      "Documentação formal de resultados, pareceres e arquiteturas institucionais.",
+    fields: [
+      "Instituição Emissora (ex: DCOMP/UFS)",
+      "Número do Relatório",
+      "Classificação de Acesso",
+    ],
   },
 ];
 
@@ -225,22 +248,26 @@ export const HOW_IT_WORKS_STEPS = [
   {
     step: 1,
     label: "Busque no catálogo",
-    detail: "Filtre por área do CNPq, tipo de publicação, orientador ou vagas abertas sem precisar de login.",
+    detail:
+      "Filtre por área do CNPq, tipo de publicação, orientador ou vagas abertas sem precisar de login.",
   },
   {
     step: 2,
     label: "Abra a página do projeto",
-    detail: "Conheça o objetivo, assista ao vídeo pitch, baixe anexos técnicos e veja o cronograma de etapas.",
+    detail:
+      "Conheça o objetivo, assista ao vídeo pitch, baixe anexos técnicos e veja o cronograma de etapas.",
   },
   {
     step: 3,
     label: "Peça uma vaga",
-    detail: "Escolha a função desejada na equipe ou entre em contato direto com os pesquisadores responsáveis.",
+    detail:
+      "Escolha a função desejada na equipe ou entre em contato direto com os pesquisadores responsáveis.",
   },
   {
     step: 4,
     label: "O responsável é notificado",
-    detail: "O orientador e o líder recebem o alerta no sino do sistema e aprovam sua entrada na equipe.",
+    detail:
+      "O orientador e o líder recebem o alerta no sino do sistema e aprovam sua entrada na equipe.",
   },
 ];
 
@@ -248,7 +275,6 @@ export const ROLE_JOURNEYS = [
   {
     role: "student",
     label: "Estudante / Pesquisador",
-    badge: "/student/dashboard",
     headline: "Monta a vitrine do projeto em minutos e recruta colegas",
     points: [
       "Submete publicações em um assistente de 6 etapas com pré-visualização da Landing Page em tempo real.",
@@ -260,8 +286,8 @@ export const ROLE_JOURNEYS = [
   {
     role: "professor",
     label: "Professor Orientador",
-    badge: "/professor/dashboard",
-    headline: "Garante a curadoria científica antes de qualquer projeto ir ao ar",
+    headline:
+      "Garante a curadoria científica antes de qualquer projeto ir ao ar",
     points: [
       "Recebe convites de orientação na caixa de entrada dedicada: o projeto só fica público após o aceite docente.",
       "Caso um convite seja recusado, a publicação é bloqueada automaticamente (ADVISOR_REJECTED).",
@@ -272,7 +298,6 @@ export const ROLE_JOURNEYS = [
   {
     role: "external",
     label: "Empresas, Investidores e Visitantes",
-    badge: "/catalog",
     headline: "Descobre talentos, softwares e pesquisas prontas para parceria",
     points: [
       "Navega pelo catálogo aberto sem barreira de cadastro ou burocracia institucional.",
@@ -284,7 +309,6 @@ export const ROLE_JOURNEYS = [
   {
     role: "admin",
     label: "Gestão Universitária (Admin)",
-    badge: "/admin/dashboard",
     headline: "Acompanha métricas de interesse e governa a plataforma",
     points: [
       "Painel executivo com total de publicações ativas, usuários, visualizações acumuladas e vagas abertas.",
@@ -301,28 +325,31 @@ export const DIFFERENTIALS = [
     title: "Página pronta em minutos",
     description:
       "O próprio aluno ou pesquisador monta a página, sem depender de TI.",
-    evidence: "Assistente visual de 6 passos com editor de Objetivo, Funcionalidades, Diferenciais e Pitch.",
+    evidence:
+      "Assistente visual de 6 passos com editor de Objetivo, Funcionalidades, Diferenciais e Pitch.",
   },
   {
     number: "02",
     title: "Curadoria acadêmica",
     description:
       "Todo projeto tem orientador confirmado. Identidade validada por ORCID e e-mail acadêmico.",
-    evidence: "Trava automática WAITING_ADVISOR + integração XML com orcid.org + verificação SMTP 24h.",
+    evidence:
+      "Trava automática WAITING_ADVISOR + integração XML com orcid.org + verificação SMTP 24h.",
   },
   {
     number: "03",
     title: "Feito para conectar",
     description:
       "Vagas, convites e notificações viram colaboração, não só exibição.",
-    evidence: "Fluxo completo de abertura de vagas por papel, candidatura discente e aceite pelo orientador.",
+    evidence:
+      "Fluxo completo de abertura de vagas por papel, candidatura discente e aceite pelo orientador.",
   },
   {
     number: "04",
     title: "Métricas de interesse",
-    description:
-      "A universidade vê quais projetos e áreas atraem atenção.",
-    evidence: "Contabilização de visualizações únicas, curtidas, comentários e ranking de projetos populares.",
+    description: "A universidade vê quais projetos e áreas atraem atenção.",
+    evidence:
+      "Contabilização de visualizações únicas, curtidas, comentários e ranking de projetos populares.",
   },
 ];
 
@@ -407,7 +434,7 @@ export const TECHNICAL_CONSULTANTS: TeamMember[] = [
   {
     name: "Prof. Rodolfo Botto",
     shortName: "Prof. Rodolfo",
-    role: "Consultoria Técnica",
+    role: "Consultoria Técnica & Docente",
     department: "DCOMP · Universidade Federal de Sergipe",
     initials: "RB",
     photo: "/profiles/botto.webp",
@@ -419,7 +446,8 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     name: "Profa. Dra. Débora Maria Coelho Nascimento",
     shortName: "Profa. Débora",
     role: "Product Owner (PO) & Especialista do Domínio",
-    focus: "Diretrizes do catálogo acadêmico, fluxos de submissão e visibilidade institucional.",
+    focus:
+      "Diretrizes do catálogo acadêmico, fluxos de submissão e visibilidade institucional.",
     initials: "DN",
     photo: "/profiles/debora.webp",
   },
@@ -427,7 +455,8 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     name: "Profa. Dra. Adicinéia Aparecida de Oliveira",
     shortName: "Profa. Adicinéia",
     role: "Product Owner (PO) & Especialista do Domínio",
-    focus: "Governança de projetos de pesquisa, extensão e indicadores universitários.",
+    focus:
+      "Governança de projetos de pesquisa, extensão e indicadores universitários.",
     initials: "AO",
     photo: "/profiles/adicineia.webp",
   },
@@ -435,7 +464,8 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     name: "Prof. Dr. Edward David Moreno Ordonez",
     shortName: "Prof. Edward",
     role: "Product Owner (PO) & Especialista do Domínio",
-    focus: "Curadoria científica, validação por ORCID e conexão com inovação e propriedade intelectual.",
+    focus:
+      "Curadoria científica, validação por ORCID e conexão com inovação e propriedade intelectual.",
     initials: "EM",
     photo: "/profiles/edward.webp",
   },
@@ -443,7 +473,8 @@ export const DOMAIN_EXPERTS_POS: TeamMember[] = [
     name: "Prof. Rodolfo Botto",
     shortName: "Prof. Rodolfo",
     role: "Product Owner (PO) & Especialista do Domínio",
-    focus: "Experiência de uso, validação de requisitos de negócio e homologação da plataforma.",
+    focus:
+      "Experiência de uso, validação de requisitos de negócio e homologação da plataforma.",
     initials: "RB",
     photo: "/profiles/botto.webp",
   },

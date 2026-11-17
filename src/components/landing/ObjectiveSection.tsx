@@ -31,7 +31,7 @@ export function ObjectiveSection() {
               key={label}
               className="inline-flex items-center gap-2 bg-slate-100 border border-slate-200/90 text-slate-800 text-xs sm:text-sm font-bold px-4 py-2 rounded-full"
             >
-              <Icon className="w-4 h-4 text-[#002855]" />
+              <Icon className="w-4 h-4 text-secondary" />
               {label}
             </span>
           ))}

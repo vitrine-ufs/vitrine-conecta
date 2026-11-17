@@ -33,8 +33,8 @@ export default function ArchitectureAndJourneys() {
       {/* 1. COMO FUNCIONA — Os 4 passos lineares exatos do Banner A1 */}
       <div>
         <div className="flex items-center gap-3 mb-4">
-          <span className="w-6 h-0.5 bg-[#00843d] inline-block" />
-          <span className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#00843d]">
+          <span className="w-6 h-0.5 bg-primary inline-block" />
+          <span className="text-xs font-extrabold uppercase tracking-[0.14em] text-primary">
             Como funciona
           </span>
         </div>
@@ -49,7 +49,7 @@ export default function ArchitectureAndJourneys() {
               <div className="bg-white border border-slate-200/90 rounded-2xl p-5 shadow-xs flex flex-col justify-between w-full">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="w-8 h-8 rounded-full bg-[#00843d] text-white font-extrabold text-sm inline-flex items-center justify-center shadow-xs">
+                    <span className="w-8 h-8 rounded-full bg-primary text-white font-extrabold text-sm inline-flex items-center justify-center shadow-xs">
                       {item.step}
                     </span>
                     {idx < HOW_IT_WORKS_STEPS.length - 1 && (
@@ -75,16 +75,13 @@ export default function ArchitectureAndJourneys() {
         <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#00843d]">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Visão por Perfil de Acesso (RBAC)
               </span>
               <h3 className="text-xl font-extrabold text-slate-900 mt-1">
                 O que cada ator realiza dentro da plataforma
               </h3>
             </div>
-            <code className="text-xs font-mono bg-slate-100 text-[#002855] px-2.5 py-1 rounded-md font-semibold">
-              {currentRole.badge}
-            </code>
           </div>
 
           <div
@@ -103,7 +100,7 @@ export default function ArchitectureAndJourneys() {
                   onClick={() => setActiveRole(item.role)}
                   className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
                     isSelected
-                      ? "bg-[#002855] text-white shadow-xs"
+                      ? "bg-secondary text-white shadow-xs"
                       : "bg-slate-100 text-slate-600 hover:bg-slate-200/70 hover:text-slate-900"
                   }`}
                 >
@@ -123,7 +120,7 @@ export default function ArchitectureAndJourneys() {
                   key={point}
                   className="flex items-start gap-3 text-sm text-slate-600 leading-relaxed"
                 >
-                  <CheckCircle2 className="w-4 h-4 text-[#00843d] shrink-0 mt-1" />
+                  <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-1" />
                   <span>{point}</span>
                 </li>
               ))}
@@ -132,8 +129,8 @@ export default function ArchitectureAndJourneys() {
         </div>
 
         {/* Coluna Direita: Máquina de Estados da Curadoria Acadêmica */}
-        <div className="lg:col-span-5 bg-[#002855] text-white rounded-2xl p-6 sm:p-8 shadow-md">
-          <div className="flex items-center gap-2 text-[#52e093] text-xs font-bold uppercase tracking-wider mb-2">
+        <div className="lg:col-span-5 bg-secondary text-white rounded-2xl p-6 sm:p-8 shadow-md">
+          <div className="flex items-center gap-2 text-primary-mint text-xs font-bold uppercase tracking-wider mb-2">
             <ShieldCheck className="w-4 h-4" />
             <span>Governança & Curadoria Docente</span>
           </div>
@@ -152,9 +149,6 @@ export default function ArchitectureAndJourneys() {
                   <span className="font-bold text-amber-300">
                     Aguardando orientador
                   </span>
-                  <span className="text-[11px] bg-amber-400/20 text-amber-200 px-2 py-0.5 rounded-full">
-                    Oculto do público
-                  </span>
                 </div>
                 <p className="text-slate-200 mt-1 leading-snug">
                   Estado inicial ao submeter projeto com orientador convidado. Dispara notificação e log auditável.
@@ -163,14 +157,11 @@ export default function ArchitectureAndJourneys() {
             </div>
 
             <div className="bg-white/10 border border-white/15 rounded-xl p-3.5 flex items-start gap-3">
-              <FileCheck className="w-4 h-4 text-[#52e093] shrink-0 mt-0.5" />
+              <FileCheck className="w-4 h-4 text-primary-mint shrink-0 mt-0.5" />
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="font-bold text-[#52e093]">
+                  <span className="font-bold text-primary-mint">
                     Publicado
-                  </span>
-                  <span className="text-[11px] bg-[#00843d] text-white px-2 py-0.5 rounded-full">
-                    Visível no catálogo
                   </span>
                 </div>
                 <p className="text-slate-200 mt-1 leading-snug">
@@ -186,9 +177,6 @@ export default function ArchitectureAndJourneys() {
                   <span className="font-bold text-sky-300">
                     Em planejamento · Em andamento
                   </span>
-                  <span className="text-[11px] bg-red-500/80 text-white px-2 py-0.5 rounded-full">
-                    + open_positions
-                  </span>
                 </div>
                 <p className="text-slate-200 mt-1 leading-snug">
                   O orientador gerencia a fase atual do projeto e habilita a flag de vagas abertas para receber candidaturas.
@@ -203,7 +191,7 @@ export default function ArchitectureAndJourneys() {
       <div className="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-xs">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#00843d]">
+            <span className="text-xs font-bold uppercase tracking-wider text-primary">
               Modelagem Polimórfica de Metadados
             </span>
             <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">
@@ -226,7 +214,7 @@ export default function ArchitectureAndJourneys() {
                   onClick={() => setSelectedCategory(cat.code)}
                   className={`px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-left transition-all cursor-pointer border ${
                     isSelected
-                      ? "bg-[#eaf6ef] border-[#00843d] text-[#00843d] shadow-2xs"
+                      ? "bg-primary-subtle border-primary text-primary shadow-2xs"
                       : "bg-slate-50 border-slate-200/80 text-slate-700 hover:border-slate-300"
                   }`}
                 >
@@ -241,9 +229,6 @@ export default function ArchitectureAndJourneys() {
               <span className="text-sm font-extrabold text-slate-900">
                 {currentCategory.name}
               </span>
-              <code className="text-[11px] font-mono bg-white border border-slate-200 px-2 py-0.5 rounded text-[#002855]">
-                {currentCategory.code}
-              </code>
             </div>
             <p className="text-xs text-slate-600 mb-3 leading-relaxed">
               {currentCategory.summary}

@@ -290,16 +290,16 @@ export default function InteractiveBrowserMockup() {
 
               const headerBg =
                 index % 3 === 0
-                  ? "bg-gradient-to-br from-[#006a31] to-[#00843d]"
+                  ? "bg-gradient-to-br from-primary-hover to-primary"
                   : index % 3 === 1
-                  ? "bg-gradient-to-br from-[#002855] to-[#0a3d7a]"
+                  ? "bg-gradient-to-br from-secondary to-[#0a3d7a]"
                   : "bg-gradient-to-br from-[#0f5c5c] to-[#137a63]";
 
               const badgeColors =
                 project.statusTone === "danger"
                   ? "bg-red-600 text-white"
                   : project.statusTone === "success"
-                  ? "bg-[#00843d] text-white"
+                  ? "bg-primary text-white"
                   : "bg-blue-600 text-white";
 
               return (
@@ -383,7 +383,6 @@ export default function InteractiveBrowserMockup() {
             <div className="mt-4 p-4 rounded-xl bg-secondary text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3 animate-fadeIn">
               <div>
                 <div className="flex items-center gap-2 text-xs text-primary-mint font-semibold">
-                  <span>Raio-X de Metadados ({activeProject.typeCode})</span>
                   <span>•</span>
                   <span>{activeProject.areaLabel}</span>
                 </div>

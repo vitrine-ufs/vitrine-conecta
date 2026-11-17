@@ -37,7 +37,7 @@ export function SiteFooter() {
         </div>
 
         <div className="text-center sm:text-right">
-          <p className="text-sm font-extrabold text-[#002855]">
+          <p className="text-sm font-extrabold text-secondary">
             Ciência da Computação
           </p>
           <p className="text-xs text-slate-500">

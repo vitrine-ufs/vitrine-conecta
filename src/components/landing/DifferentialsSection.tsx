@@ -6,7 +6,7 @@ export function DifferentialsSection() {
   return (
     <section
       id="diferenciais"
-      className="py-16 sm:py-24 bg-[#002855] text-white scroll-mt-16"
+      className="py-16 sm:py-24 bg-secondary text-white scroll-mt-16"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading label="Diferenciais" light />
@@ -23,10 +23,10 @@ export function DifferentialsSection() {
             >
               <div>
                 <div className="flex items-center gap-2 mb-4">
-                  <span className="w-7 h-7 rounded-lg bg-[#00843d]/30 border border-[#52e093]/30 flex items-center justify-center">
+                  <span className="w-7 h-7 rounded-lg bg-primary/30 border border-primary-mint/30 flex items-center justify-center">
                     <DifferentialIcon number={item.number} />
                   </span>
-                  <span className="text-sm font-mono font-bold text-[#52e093]">
+                  <span className="text-sm font-mono font-bold text-primary-mint">
                     {item.number}
                   </span>
                 </div>

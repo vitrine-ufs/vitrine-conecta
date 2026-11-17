@@ -6,7 +6,7 @@ export function FeaturesSection() {
   return (
     <section
       id="funcionalidades"
-      className="py-16 sm:py-24 bg-[#f6f8fa] scroll-mt-16"
+      className="py-16 sm:py-24 bg-bg-light scroll-mt-16"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading label="Principais Funcionalidades" />
@@ -24,11 +24,11 @@ export function FeaturesSection() {
           {MAIN_FEATURES.map((feature) => (
             <article
               key={feature.id}
-              className="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md hover:border-[#00843d]/40 transition-all flex flex-col justify-between"
+              className="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-xs hover:shadow-md hover:border-primary/40 transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="mb-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#eaf6ef] flex items-center justify-center">
+                  <div className="w-11 h-11 rounded-xl bg-primary-subtle flex items-center justify-center">
                     <FeatureIcon id={feature.id} />
                   </div>
                 </div>

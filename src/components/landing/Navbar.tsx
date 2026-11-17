@@ -1,5 +1,4 @@
 import { Box, ArrowUpRight } from "lucide-react";
-import { GithubIcon } from "./icons";
 
 const NAV_LINKS = [
   { href: "#objetivo", label: "Objetivo" },
@@ -42,15 +41,6 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2.5">
-          <a
-            href="https://github.com/DCOMP-UFS/praticas.vitrineUFS"
-            target="_blank"
-            rel="noreferrer"
-            className="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold text-white/90 hover:text-white bg-white/10 hover:bg-white/15 px-3.5 py-2 rounded-xl transition-colors"
-          >
-            <GithubIcon className="w-4 h-4" />
-            <span>GitHub</span>
-          </a>
           <a
             href="https://vitrinepubliufs-kohl.vercel.app"
             target="_blank"
