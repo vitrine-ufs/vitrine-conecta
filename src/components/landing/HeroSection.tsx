@@ -40,7 +40,7 @@ export function HeroSection() {
           </h1>
 
           <p className="text-base sm:text-xl text-slate-200 leading-relaxed max-w-3xl font-normal">
-            O Vitrine Conecta é o catálogo vivo de tudo que a universidade produz, e a ponte entre quem cria e quem procura.
+            O Vitrine Conecta é o catálogo vivo de tudo que uma universidade produz, e a ponte entre quem cria e quem procura.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">

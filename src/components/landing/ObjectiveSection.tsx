@@ -18,7 +18,7 @@ export function ObjectiveSection() {
         <SectionHeading label="Objetivo" />
 
         <p className="text-xl sm:text-2xl lg:text-[28px] text-slate-800 leading-snug max-w-5xl font-medium">
-          Dar visibilidade ao que a universidade produz{" "}
+          Dar visibilidade ao que uma universidade produz{" "}
           <strong className="font-extrabold text-slate-950">
             (pesquisas, softwares, provas de conceito, extensão, iniciação científica e artigos)
           </strong>{" "}
