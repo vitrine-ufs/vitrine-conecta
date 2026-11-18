@@ -10,7 +10,7 @@ export function ContactSection() {
               Explore e Entre em Contato
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 mb-3">
-              Pronto para conhecer os projetos da UFS?
+              Pronto para conhecer projetos inovadores?
             </h2>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">
               Acesse a versão publicada da plataforma ou fale com a coordenação do projeto pelo canal institucional do Departamento de Computação (DCOMP/UFS).
